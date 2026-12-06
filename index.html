@@ -13,7 +13,7 @@
       <p class="eyebrow">Realmfront: Conquest</p>
       <h1>Privacy Policy</h1>
       <p class="lead">What the game stores, what leaves your device, and who else is involved. This describes how the app actually behaves, not what it might do later.</p>
-      <p class="stamp">Last updated: 11 September 2026 · Package <code>com.goethe47.realmfront</code></p>
+      <p class="stamp">Last updated: 6 December 2026 · Package <code>com.goethe47.realmfront</code></p>
       <nav class="nav">
         <a href="index.html" aria-current="page">Privacy</a>
         <a href="licenses.html">Licences &amp; credits</a>
@@ -38,16 +38,15 @@
         <li><strong>Your points and permanent upgrades</strong> — the meta currency you have earned and the level of each upgrade you have bought with it.</li>
         <li><strong>Which one-off hints you have already seen</strong>, so the game stops repeating them.</li>
         <li><strong>Your music setting.</strong></li>
-        <li><strong>Your age bracket</strong> — whether you said you are 13–17 or 18 and over. No date of birth is asked for and none is stored.</li>
+        <li><strong>Your age bracket</strong> — if the in-game check is available and you use it, one of three brackets: under 13, 13–17, or 18 and over. We do not store the number you select or your date of birth.</li>
         <li><strong>Your two advertising settings</strong> — whether ads may be personalised, and whether you asked that your personal information not be sold or shared.</li>
         <li><strong>How many matches you have finished</strong>, used only to keep the first few clear of full-screen advertisements.</li>
       </ul>
       <p>None of this contains a name, an email address, a contact, a photo, a file, a message or a location. It is not tied to any identifier that would let anyone recognise you.</p>
 
       <h2>Advertising</h2>
-      <p>Realmfront shows advertisements through <strong>Unity LevelPlay</strong>, Unity's mediation SDK, together with the ad networks whose adapters are included in the build. Ads appear in three forms:</p>
+      <p>Realmfront shows advertisements through <strong>Unity LevelPlay</strong>, Unity's mediation SDK, together with the ad networks whose adapters are included in the build. Starting with version 0.8.4, ads appear in two forms. Older versions may still show banner ads.</p>
       <ul>
-        <li><strong>A banner</strong> along the bottom edge of the screen, both in the menu and during a match. It sits in a strip of its own and never covers the map or the buttons.</li>
         <li><strong>Rewarded video you choose to watch.</strong> Offered in exchange for extra points, or for the bonuses the shop grants. It never starts by itself: it plays only if you tap the button offering it, and the reward is given only if the advertisement is actually watched through. Declining costs nothing.</li>
         <li><strong>An occasional full-screen advertisement</strong> between matches.</li>
       </ul>
@@ -57,20 +56,24 @@
       </ul>
       <p>Unity's dashboard can change which advertisements and placements are served without an app update. Adding a genuinely new advertising <em>network</em> is different: it means putting its adapter into the build, which means a new version of the app, an update to this page, and an update to the Data safety section in Google Play before it goes out.</p>
 
+      <h2>Age information from Google Play</h2>
+      <p>On supported Android devices, Realmfront checks which age-related requirements apply through the <a href="https://developer.android.com/google/play/age-signals/overview">Google Play Age Signals API</a>. Where a check is required, Google Play handles verification. Where sharing is optional, Google Play may ask whether you want to share. You can also request the check from <strong>Settings → Age &amp; ads privacy</strong>. Where an in-game age check is available, it is separate from Google Play sharing. If you have not already saved an answer in the game, Realmfront asks for one whether or not you chose to share with Google Play. If Google Play asks for verification, Realmfront can open Google Play so you can complete it there.</p>
+      <p>Google Play may return an age range, a status that says no information was shared, or a requirement to verify. Realmfront processes the response on your device during the session. We do not store the Google Play age range or any Play age-signal identifier, transmit them to our own servers, or give them to Unity LevelPlay, advertising networks, or analytics services. A Google Play age range does not grant permission for personalised advertising.</p>
+
       <h2>Your age, and your advertising settings</h2>
-      <p>When you first open Realmfront, after choosing a language, the game asks which age bracket you are in: <strong>13–17</strong> or <strong>18 or older</strong>. It does not ask for your date of birth and does not store one. The game is intended for players aged 13 and over.</p>
-      <p><strong>If you are 13–17</strong>, advertising is never personalised and the advertising services are always told not to sell or share your personal information. There is nothing to choose, and the game says so on its own screen. This is not a way to have fewer advertisements: players under 18 see the same banners, the same rewarded videos and the same full-screen advertisements, at the same frequency, as everybody else.</p>
+      <p>Where the separate in-game age check is available, Realmfront asks for your age without collecting a date of birth. The game saves only the bracket. Players who indicate they are under 13 do not receive ads. The advertising SDK does not start for those players, and rewarded ads are unavailable. Where the in-game check is unavailable, or the required Google Play flow has not been resolved, Realmfront keeps ads off rather than substituting a self-reported age.</p>
+      <p><strong>If you are 13–17</strong>, advertising is never personalised and the advertising services are always told not to sell or share your personal information. There is nothing to choose, and the game says so on its own screen. When the in-game check is available, players aged 13–17 may still see optional rewarded videos and occasional full-screen ads.</p>
       <p><strong>If you are 18 or older</strong>, you are asked two separate questions, because they are two different things:</p>
       <ul>
         <li><strong>How ads are selected</strong> — personalised, or not personalised.</li>
         <li><strong>Whether your personal information may be sold or shared</strong> — a choice you make independently of the first one.</li>
       </ul>
-      <p>Both are shown to every adult player, rather than trying to work out where you are first. Both are stored locally on your device and passed to Unity LevelPlay before the advertising SDK starts. You can change them, and correct your age bracket, from <strong>Settings → Age &amp; ads privacy</strong>. A change applies from then on; an advertisement already loaded may still have been requested under the previous setting.</p>
+      <p>Both are offered when the separate in-game check is available and you tell us you are 18 or over. Both are stored locally on your device and passed to Unity LevelPlay before the advertising SDK starts. You can change them, and correct your age bracket, from <strong>Settings → Age &amp; ads privacy</strong>. A change applies from then on; an advertisement already loaded may still have been requested under the previous setting.</p>
       <p>Turning personalisation off does not stop advertising, and it does not stop technical data from being sent: an advertisement still has to be fetched and displayed, which needs the information described above.</p>
       <p>Android also lets you reset or delete your advertising identifier in the system privacy settings. The exact path depends on your Android version and device manufacturer.</p>
 
       <h2>Children</h2>
-      <p>Realmfront: Conquest is not directed to children under 13, and we do not knowingly collect personal data from them. The game asks for an age bracket on first launch and treats everyone under 18 as not eligible for personalised advertising. If you believe a child has used the app in a way that involved their personal data, write to the address above and we will act on it.</p>
+      <p>Realmfront: Conquest is not directed to children under 13, and we do not knowingly collect personal data from them. Our separate in-game age check never enables personalised advertising for someone under 18. If a player reports being under 13, ads are not enabled. If you believe a child has used the app in a way that involved their personal data, write to the address above and we will act on it.</p>
 
       <h2 id="deletion">Deleting your data</h2>
       <p>Everything the game keeps is on your device, and there is no copy of your progress on a Realmfront server. The app asks Android not to include its data in backups, so <strong>uninstalling it removes that data</strong>; clearing the app's data from the Android settings does the same and leaves the app installed. Some device-transfer features may still carry app settings across, depending on your device and system settings. Because there is no account and no server copy, there is nothing further for us to delete on our side.</p>
@@ -80,7 +83,7 @@
       <p>The game does not read your device's location. The region you play is a chapter of the campaign and has nothing to do with where you are. Where the map data itself comes from is on the <a href="licenses.html">licences page</a>.</p>
 
       <h2>Permissions</h2>
-      <p>The game needs internet access, and that is used for advertising only. It does not ask for the camera, the microphone, contacts, photos, files or location.</p>
+      <p>The game needs internet access for advertising and to communicate with Google Play for the age check. It does not ask for the camera, the microphone, contacts, photos, files or location.</p>
 
       <h2>Changes to this policy</h2>
       <p>If the app starts doing something this page does not describe — a new ad network, analytics, anything of that kind — this page is updated before that version reaches players, and the date at the top changes with it.</p>

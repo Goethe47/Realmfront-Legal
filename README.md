@@ -23,12 +23,11 @@ the game's own credits.
 
 ## Before this goes live
 
-The privacy policy describes an **ad-supported build**, which is what the closed test will
-ship. LevelPlay is not in the game yet, so check these off as the integration lands:
+The privacy policy describes the Android build with Play Age Signals and Unity LevelPlay. Check these before publishing the page with that game update:
 
-- [ ] LevelPlay is actually in the build, and the ad formats match what the policy says:
-      a banner in the reserved strip at the bottom, rewarded video by choice, and an
-      occasional full-screen advertisement between matches.
+- [ ] Verify the Play-installed age-sharing flow and that a self-declared player under 13 causes no LevelPlay initialization or ad requests.
+- [ ] Confirm the enabled ad formats match the policy:
+      rewarded video by choice and an occasional full-screen advertisement between matches.
 - [ ] The list of ad networks under "Advertising" matches the adapters actually included.
       Right now the page names only Unity; add any other network you enable.
 - [ ] The consent screen described under "Your choice about personalised advertising"
